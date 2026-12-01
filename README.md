@@ -4,6 +4,8 @@
 
 **🌐 Sayt: [bashlings.uz](https://www.bashlings.uz)** — kitobni onlayn o'qing.
 
+![bashlings demo: mashq yiqiladi, maslahat olinadi, tuzatiladi va testdan o'tadi](docs/public/demo.gif)
+
 ---
 
 ## Uchta tayanch (Three Pillars)
